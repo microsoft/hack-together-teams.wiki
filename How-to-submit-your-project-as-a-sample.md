@@ -61,20 +61,14 @@ This is also a good time to check to make sure you have removed any secrets or t
 
 You will need to have a screenshot picture of your sample in action in the `README.md` file ("pics or it didn't happen"). The preview image must be located in the `/assets/` folder in the root your you solution. Even if it's a simple bot sending a single chat message, please include a screen shot!
 
-### 5. Teams manifest
 
-Your sample should include a folder called "Manifest" containing a Teams `manifest.json` file and well-formed Teams application icons. 
+### 5. Telemetry
 
- * If the manifest works as-is, you may optionally include an installable Teams application package (zip archive containing these files).
- * If the `manifest.json` requires modification before use, please do not include a zip archive. Instead, include instructions in your `README.md` file explaining how to modify the manifest and create the Teams application package
+The `README` template contains a specific tracking image at the bottom of the file with an `img` tag, where the `src` attribute points to `https://pnptelemetry.azurewebsites.net/teams-dev-samples/samples/readme-template`. This is a transparent image which is used to track viewership of individual samples in GitHub.
 
-### 6. Telemetry
+Update the image `src` attribute according with the repository name and folder information. For example, if your sample is named `react-todo` in the `samples` folder, you should update the `src` attribute to `https://pnptelemetry.azurewebsites.net/teams-dev-samples/samples/react-todo`
 
-The `README` template contains a specific tracking image at the bottom of the file with an `img` tag, where the `src` attribute points to `https://pnptelemetry.azurewebsites.net/sp-dev-fx-webparts/samples/readme-template`. This is a transparent image which is used to track viewership of individual samples in GitHub.
-
-Update the image `src` attribute according with the repository name and folder information. For example, if your sample is named `react-todo` in the `samples` folder, you should update the `src` attribute to `https://pnptelemetry.azurewebsites.net/sp-dev-fx-webparts/samples/react-todo`
-
-### 7. Create app template JSON File 
+### 6. Create app template JSON File 
 
 Copy paste the below JSON into a file with a text editor and replace the placeholders with metadata of your app. See placeholder reference table below. Placeholders are usually enclosed in angle braces, like <prefix> or <name>. You can also add or remove data as needed, following the JSON syntax rules. 
 ```JSON
@@ -85,14 +79,14 @@ Copy paste the below JSON into a file with a text editor and replace the placeho
         "source": "pnp",
         "title": "<title>",
         "shortDescription": "<short-description>",
-        "url": "https://github.com/pnp/teams-dev-samples/tree/main/samples/<prefix>-<name>",
+        "url": "https://github.com/pnp/teams-dev-samples/tree/main/samples/<app-name>",
         "longDescription": [
             "<long-description>"
         ],
         "creationDateTime": "<yyyy-mm-dd>",
         "updateDateTime": "<yyyy-mm-dd>",
         "products": [
-            "Teams Global Hack "
+            "Teams Global Hack"
         ],
         "metadata": [
             {
@@ -140,7 +134,7 @@ Copy paste the below JSON into a file with a text editor and replace the placeho
             {
                 "type": "image",
                 "order": 100,
-                "url": "https://pnp.github.io/teams-dev-samples/img/thumbnails/<prefix>-<name>.png",
+                "url": "https://pnp.github.io/teams-dev-samples/img/thumbnails/<app-name>.png",
                 "alt": "Preview of app"
             }
         ],
@@ -178,7 +172,7 @@ Copy paste the below JSON into a file with a text editor and replace the placeho
 
 placeholder | description | example
 -- | -- | --
-`<prefix>` | The prefix for your app. Choose any from below-  app-, These are samples of apps that have multiple features such as a tab and a bot bot-, These are simple bots, intended to show a single capability or pattern msgext-, These are simple messaging extensions, intended to show a single capability or pattern tabs-, These are simple tabs, intended to show a single capability or pattern | app-ReporterPlus
+`<app-name>` | Name of your app (see folder naming) | app-ReporterPlus
 `<name>` | Name of your app. Capitalise each word. | ReporterPlus
 `<title>` | Title of your app | ReporterPlus - Teams Device Capabilities Application
 `<short-description>` | Brief description of your app | The sample app demonstrates the power of integrating Teams platform with device capabilities such as camera...
