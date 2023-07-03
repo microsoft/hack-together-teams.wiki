@@ -59,7 +59,7 @@ This is also a good time to check to make sure you have removed any secrets or t
 
 ### 4. Screen shot
 
-You will need to have a screenshot picture of your sample in action in the `README.md` file ("pics or it didn't happen"). The preview image must be located in the `/assets/` folder in the root your you solution. Even if it's a simple bot sending a single chat message, please include a screen shot!
+You will need to have a screenshot picture of your sample in action in the `README.md` file ("pics or it didn't happen"). The preview image must be located in the `/assets/` folder in the root of your solution. Even if it's a simple bot sending a single chat message, please include a screen shot!
 
 
 ### 5. Telemetry
