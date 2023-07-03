@@ -71,6 +71,8 @@ Update the image `src` attribute according with the repository name and folder i
 ### 6. Create app template JSON File 
 
 Copy paste the below JSON into a file with a text editor and replace the placeholders with metadata of your app. See placeholder reference table below. Placeholders are usually enclosed in angle braces, like <prefix> or <name>. You can also add or remove data as needed, following the JSON syntax rules. 
+Here is an example of a prepopulated template [https://github.com/pnp/teams-dev-samples/blob/main/samples/app-ReporterPlus/assets/sample.json](https://github.com/pnp/teams-dev-samples/blob/main/samples/app-ReporterPlus/assets/sample.json)
+
 ```JSON
 [
     {
@@ -172,7 +174,7 @@ Copy paste the below JSON into a file with a text editor and replace the placeho
 
 placeholder | description | example
 -- | -- | --
-`<app-name>` | Name of your app (see folder naming) | app-ReporterPlus
+`<app-name>` | Name of your app ([see here for naming convention](https://github.com/microsoft/hack-together-teams/wiki/How-to-submit-your-project-as-a-sample#1-folder)) | app-ReporterPlus
 `<name>` | Name of your app. Capitalise each word. | ReporterPlus
 `<title>` | Title of your app | ReporterPlus - Teams Device Capabilities Application
 `<short-description>` | Brief description of your app | The sample app demonstrates the power of integrating Teams platform with device capabilities such as camera...
