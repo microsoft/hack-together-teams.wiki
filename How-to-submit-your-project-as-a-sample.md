@@ -93,19 +93,19 @@ Here is an example of a prepopulated template [https://github.com/pnp/teams-dev-
         "metadata": [
             {
                 "key": "TEAMS-SAMPLE-SOURCE",
-                "value": "pnp"
+                "value": "appTemplate, botBuilder, msftTeams, officeDev, pnp"
             },
             {
                 "key": "TEAMS-SAMPLE-TYPE",
-                "value": "demo"
+                "value": "apptemplate, barebones, demo, solution"
             },
             {
                 "key": "TEAMS-CLIENT-LANGUAGE",
-                "value": "<client-lang>"
+                "value": "csharp, java, javascript, powerapps, powerautomate, python, typescript"
             },
             {
                 "key": "TEAMS-CLIENT-PLATFORM",
-                "value": "<client-platform>"
+                "value": "react,spfx"
             },
             {
                 "key": "TEAMS-CLIENT-UI",
@@ -125,7 +125,7 @@ Here is an example of a prepopulated template [https://github.com/pnp/teams-dev-
             },
             {
                 "key": "TEAMS-FEATURES",
-                "value": "<teams-features>"
+                "value": "bot, connector, meetings, msgext, tab, taskmodule, webhook"
             },
             {
                 "key": "TEAMS-GENERATOR",
@@ -180,13 +180,10 @@ placeholder | description | example
 `<short-description>` | Brief description of your app | The sample app demonstrates the power of integrating Teams platform with device capabilities such as camera...
 `<long-description>` | Longer description of your app | Teams apps allow end users to do more by directly integrating with native device capabilities. This integration also reduces...
 `<yyyy-mm-dd>` | Created date in format yyyy-mm-dd | 2021-06-24
-`<client-lang>` | Client code programming language | csharp
-`<client-platform>` | Client code platform | spa
 `<client-ui>` | Client UI library | jquery
 `<server-language>` | Server-side code programming language | csharp
 `<server-platform>` | Server-side code platform | netcore
 `<bot-version>` | Bot framework version | bot46
-`<teams-features>` | Teams extensibility capabilities in the app like tabs, bots, message extensions etc. Comma separated. | bot, msgext
 `<github-account-alias>` | Author’s github account alias |  
 `<company-name>` | Company name of author |  
 `<url-profile-pic>` | Url to a profile pic of the author |  
