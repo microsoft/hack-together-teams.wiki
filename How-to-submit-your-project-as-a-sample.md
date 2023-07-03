@@ -72,6 +72,6 @@ Update the image `src` attribute according with the repository name and folder i
 - Commit your changes using descriptive commit message.
 - Create a pull request from your own fork and target the `main` branch in the [upstream repo](https://github.com/pnp/teams-dev-samples/tree/main)
 - Fill up the PR template with the requested details
-- Add label `teams global hack` to the PR. This will help us do some additional house keeping to your project to add a template file to make it discoverable in various websites like [adoption.microsoft.com](adoption.microsoft.com)
+- Add label `teams global hack` to the PR. This will help us do some additional house keeping to your project to add a template file to make it discoverable in various websites like [adoption.microsoft.com](https://adoption.microsoft.com/sample-solution-gallery/)
 
 Read more about the complete [contribution guidelines](https://github.com/pnp/teams-dev-samples/blob/main/CONTRIBUTING.md)
