@@ -1,20 +1,9 @@
 ## Fork the samples repo
 
 * Fork the `teams-dev-samples` [repository](https://github.com/pnp/teams-dev-samples) from GitHub
-* Create a local git repository
-
-    ```shell
-    md teams-dev-samples
-    cd teams-dev-samples
-    git init
-    ```
-
-* Pull your forked copy of `teams-dev-samples` into your local repository
-
-    ```shell
-    git remote add origin https://github.com/yourgitaccount/teams-dev-samples.git
-    git pull origin main
-    ```
+  ```shell
+   git clone https://github.com/pnp/teams-dev-samples.git
+  ```
 
 * Create a new branch from the main branch in your fork for the contribution
 
