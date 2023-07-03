@@ -75,7 +75,7 @@ Copy paste the below JSON into a file with a text editor and replace the placeho
 [
     {
         "name": "pnp-sp-dev-teams-sample-<app-name>",
-        "reponame": "<prefix>-<name>",
+        "reponame": "<app-name>",
         "source": "pnp",
         "title": "<title>",
         "shortDescription": "<short-description>",
