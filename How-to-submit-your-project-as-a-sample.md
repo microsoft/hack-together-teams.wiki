@@ -1,6 +1,6 @@
 ## Fork the samples repo
 
-* Fork the `teams-dev-samples` [repository](https://github.com/pnp/teams-dev-samples) from GitHub
+* Fork the `teams-dev-samples` [repository](https://github.com/pnp/teams-dev-samples) from GitHub and clone the forked repo into your local machine
   ```shell
    git clone <your-forked-url>
   ```
