@@ -36,7 +36,7 @@ Your sample folder should contain a `README.md` file for your contribution. Plea
 | a SharePoint Framework solution | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/spfx-sample/README.md) |
 | a Web service based on .NET | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/dotnet-sample/README.md) |
 | a Web service based on nodeJS | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/node-sample/README.md) |
-| something else | [README.md](https://github.com/pnp/teams-dev-samples/samples/_SAMPLE_templates/any-sample/README.md) |
+| something else | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/any-sample/README.md) |
 
 Please copy the template to your project and update it accordingly. Your `README.md` must be named exactly `README.md` -- with capital letters -- as this is the information we use to make your sample public.
 
