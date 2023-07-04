@@ -10,12 +10,18 @@
    ```shell
     git checkout -b mysamplebranch main
    ```
+
 ## Sample Naming and Structure
 
 New sample submissions must follow these naming and structure guidelines:
 
 ### 1. Folder
 
+ Go into the cloned folder
+
+   ```shell
+    cd teams-dev-samples
+   ```
 Each sample should be in its own folder within the /samples directory. Your folder name should include a prefix depending on the type of sample, as follows:
 
 | Prefix | Description |
