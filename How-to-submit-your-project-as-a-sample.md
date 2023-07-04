@@ -2,7 +2,7 @@
 
 * Fork the `teams-dev-samples` [repository](https://github.com/pnp/teams-dev-samples) from GitHub
   ```shell
-   git clone https://github.com/pnp/teams-dev-samples.git
+   git clone <your-forked-url>
   ```
 
 * Create a new branch from the main branch in your fork for the contribution
