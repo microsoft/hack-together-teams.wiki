@@ -31,11 +31,11 @@ Your sample folder should contain a `README.md` file for your contribution. Plea
 
 | If your sample is | use this template |
 | --- | --- |
-| a Single Page application | [README.md](https://github.com/pnp/teams-dev-samples/samples/_SAMPLE_templates/spa-sample/README.md) |
-| a Power App | [README.md](https://github.com/pnp/teams-dev-samples/samples/_SAMPLE_templates/powerapp-sample/README.md) |
-| a SharePoint Framework solution | [README.md](https://github.com/pnp/teams-dev-samples/samples/_SAMPLE_templates/spfx-sample/README.md) |
-| a Web service based on .NET | [README.md](https://github.com/pnp/teams-dev-samples/samples/_SAMPLE_templates/dotnet-sample/README.md) |
-| a Web service based on nodeJS | [README.md](https://github.com/pnp/teams-dev-samples/samples/_SAMPLE_templates/node-sample/README.md) |
+| a Single Page application | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/spa-sample/README.md) |
+| a Power App | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/powerapp-sample/README.md) |
+| a SharePoint Framework solution | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/spfx-sample/README.md) |
+| a Web service based on .NET | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/dotnet-sample/README.md) |
+| a Web service based on nodeJS | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/node-sample/README.md) |
 | something else | [README.md](https://github.com/pnp/teams-dev-samples/samples/_SAMPLE_templates/any-sample/README.md) |
 
 Please copy the template to your project and update it accordingly. Your `README.md` must be named exactly `README.md` -- with capital letters -- as this is the information we use to make your sample public.
@@ -50,9 +50,9 @@ The [.gitignore](https://git-scm.com/docs/gitignore) file controls which files a
 | --- | --- |
 | a Single Page application | You may find [these samples](https://github.com/github/gitignore) to be helpful |
 | a Power App | usually not required |
-| a SharePoint Framework solution | [.gitignore](https://github.com/pnp/teams-dev-samples/samples/_SAMPLE_templates/spfx-sample/.gitignore) |
-| a Web service based on .NET | [.gitignore](https://github.com/pnp/teams-dev-samples/samples/_SAMPLE_templates/dotnet-sample/.gitignore) |
-| a Web service based on nodeJS | [.gitignore](https://github.com/pnp/teams-dev-samples/samples/_SAMPLE_templates/node-sample/.gitignore) |
+| a SharePoint Framework solution | [.gitignore](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/spfx-sample/.gitignore) |
+| a Web service based on .NET | [.gitignore](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/dotnet-sample/.gitignore) |
+| a Web service based on nodeJS | [.gitignore](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/node-sample/.gitignore) |
 | something else | You may find [these samples](https://github.com/github/gitignore) to be helpful |
 
 This is also a good time to check to make sure you have removed any secrets or tenant-specific settings from your sample such as application IDs and secrets. Consider adding files that contain secrets (.env, appSettings.json, etc.) to your .gitignore, and providing sample files instead with instructions to copy and fill them in. That way you'll prevent others from accidentally checking in their secrets as well.
