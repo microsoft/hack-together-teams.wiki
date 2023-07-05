@@ -63,7 +63,7 @@ The [.gitignore](https://git-scm.com/docs/gitignore) file controls which files a
 
 This is also a good time to check to make sure you have removed any secrets or tenant-specific settings from your sample such as application IDs and secrets. Consider adding files that contain secrets (.env, appSettings.json, etc.) to your .gitignore, and providing sample files instead with instructions to copy and fill them in. That way you'll prevent others from accidentally checking in their secrets as well.
 
-### 4. Screen shot
+### 4. Screenshot
 
 You will need to have a screenshot picture of your sample in action in the `README.md` file ("pics or it didn't happen"). The preview image must be located in the `/assets/` folder in the root of your solution. Even if it's a simple bot sending a single chat message, please include a screen shot!
 
