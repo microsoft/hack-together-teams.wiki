@@ -33,42 +33,20 @@ Each sample should be in its own folder within the /samples directory. Your fold
 
 ### 2. README.md file
 
-Your sample folder should contain a `README.md` file for your contribution. Please base your `README.md` file on one of the following templates:
-
-| If your sample is | use this template |
-| --- | --- |
-| a Single Page application | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/spa-sample/README.md) |
-| a Power App | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/powerapp-sample/README.md) |
-| a SharePoint Framework solution | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/spfx-sample/README.md) |
-| a Web service based on .NET | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/dotnet-sample/README.md) |
-| a Web service based on nodeJS | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/node-sample/README.md) |
-| something else | [README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/any-sample/README.md) |
+Your sample folder should contain a `README.md` file for your contribution. Please base your `README.md` file based on this sample
+[README.md](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/any-sample/README.md) 
 
 Please copy the template to your project and update it accordingly. Your `README.md` must be named exactly `README.md` -- with capital letters -- as this is the information we use to make your sample public.
 
 Each README.md file must contain detailed build and use instructions.
 
-### 3. .gitignore
 
-The [.gitignore](https://git-scm.com/docs/gitignore) file controls which files are ignored, to prevent checking in files that are part of packages and other files generated at build time. Since the samples run on many different platforms it is not possible to have a global .gitignore file that will work with all of them. Please include a .gitignore file in your sample folder that will ignore any packages and other files that will be created in your solution.
-
-| If your sample is | sample gitignore |
-| --- | --- |
-| a Single Page application | You may find [these samples](https://github.com/github/gitignore) to be helpful |
-| a Power App | usually not required |
-| a SharePoint Framework solution | [.gitignore](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/spfx-sample/.gitignore) |
-| a Web service based on .NET | [.gitignore](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/dotnet-sample/.gitignore) |
-| a Web service based on nodeJS | [.gitignore](https://github.com/pnp/teams-dev-samples/tree/main/samples/_SAMPLE_templates/node-sample/.gitignore) |
-| something else | You may find [these samples](https://github.com/github/gitignore) to be helpful |
-
-This is also a good time to check to make sure you have removed any secrets or tenant-specific settings from your sample such as application IDs and secrets. Consider adding files that contain secrets (.env, appSettings.json, etc.) to your .gitignore, and providing sample files instead with instructions to copy and fill them in. That way you'll prevent others from accidentally checking in their secrets as well.
-
-### 4. Screenshot
+### 3. Screenshot
 
 You will need to have a screenshot picture of your sample in action in the `README.md` file ("pics or it didn't happen"). The preview image must be located in the `/assets/` folder in the root of your solution. Even if it's a simple bot sending a single chat message, please include a screen shot!
 
 
-### 5. Telemetry
+### 4. Telemetry
 
 The `README` template contains a specific tracking image at the bottom of the file with an `img` tag, where the `src` attribute points to `https://pnptelemetry.azurewebsites.net/teams-dev-samples/samples/readme-template`. This is a transparent image which is used to track viewership of individual samples in GitHub.
 
